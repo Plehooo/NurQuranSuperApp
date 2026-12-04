@@ -3,7 +3,7 @@ package com.adit.nurquran.domain.usecase
 import com.adit.nurquran.domain.model.PrayerSchedule
 import com.batoulapps.adhan.CalculationMethod
 import com.batoulapps.adhan.Coordinates
-import com.batoulapps.adhan.DateComponents
+import com.batoulapps.adhan.data.DateComponents
 import com.batoulapps.adhan.Madhab
 import com.batoulapps.adhan.PrayerTimes
 import java.text.SimpleDateFormat
