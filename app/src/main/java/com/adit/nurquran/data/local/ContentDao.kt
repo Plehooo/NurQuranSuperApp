@@ -15,7 +15,7 @@ interface ContentDao {
     @Query("SELECT * FROM quran_verses WHERE surahNumber = :surah ORDER BY ayahNumber")
     fun observeSurah(surah: Int): Flow<List<QuranVerseEntity>>
 
-    @Query("SELECT * FROM quran_fts WHERE quran_fts MATCH :query LIMIT 100")
+    @Query("SELECT rowid, surah_name, arabic, transliteration, translation FROM quran_fts WHERE quran_fts MATCH :query LIMIT 100")
     suspend fun searchQuran(query: String): List<QuranFtsEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
