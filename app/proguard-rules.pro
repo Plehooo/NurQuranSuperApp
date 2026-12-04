@@ -1,0 +1,3 @@
+-keep class com.adit.nurquran.data.remote.dto.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
